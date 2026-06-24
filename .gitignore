@@ -1,0 +1,47 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+web_dist/
+
+# Virtual environments
+.venv/
+.idea/
+
+# Runtime and private deployment files
+data/
+config.json
+DEPLOY_LOCAL.md
+docker-compose.prod.yml
+deploy_overrides/
+edit/
+assets/account_pool.png
+
+docker-compose-local.yml
+
+.claude/settings.local.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# Frontend dependencies and build outputs
+node_modules/
+web/node_modules/
+web/.next/
+web/out/
+
+# Git cache
+git_cache/
+.codex-public-export/
